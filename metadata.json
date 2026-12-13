@@ -1,0 +1,8 @@
+{
+  "name": "Skyline Residences",
+  "description": "Interactive luxury real estate showcase for Skyline Residences featuring a 3D clickable tower explorer, 3D floor plan cutaways, curated room tours, amenities, location map, and enquiry form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
